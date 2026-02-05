@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+            width: 90%;
+            max-width: 500px;
+            color: white;
+        }
+        
+        .search-box {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        
+        input {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+        }
+        
+        button {
+            padding: 12px 30px;
+            background: rgba(255, 255, 255, 0.3);
+            border: none;
+            border-radius: 10px;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        button:hover {
+            background: rgba(255, 255, 255, 0.5);
+        }
+        
+        .weather-info {
+            text-align: center;
+        }
+        
+        .city {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .temp {
+            font-size: 48px;
+            margin: 20px 0;
+        }
+        
+        .description {
+            font-size: 18px;
+            text-transform: capitalize;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name...">
+            <button onclick="searchWeather()">Search</button>
+        </div>
+        <div class="weather-info">
+            <div class="city" id="city">--</div>
+            <div class="temp" id="temp">--°C</div>
+            <div class="description" id="description">--</div>
+        </div>
+    </div>
+    
+    <script>
+        function searchWeather() {
+            const city = document.getElementById('cityInput').value;
+            if (!city) return;
+            
+            // Add your weather API integration here
+            console.log('Searching for:', city);
+        }
+    </script>
+</body>
+</html>
